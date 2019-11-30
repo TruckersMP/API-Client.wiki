@@ -54,4 +54,12 @@ To get the data from the model, a number of helpful getters have been created as
 Below is an example of how you would get the players name:
 
 ```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\Client();
+$player = $client->player(28159)->get();
+
+$name = $client->getName();
 ```
