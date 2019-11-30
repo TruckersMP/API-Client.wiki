@@ -41,7 +41,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `getGroupId()`  | int | The ID of the group the player belongs to  |
 | `getGroupName()`  | string | The name of the group the player belongs to  |
 | `isBanned()`  | bool | If the user is currently banned  |
-| `getBannedUntilDate()`  | Carbon | The date and time the ban will expire (UTC) or null if not banned or ban is permanent  |
+| `getBannedUntilDate()`  | ?Carbon | The date and time the ban will expire (UTC) or null if not banned or ban is permanent  |
 | `hasBansHidden()`  | bool | If the players bans are hidden  |
 | `isAdmin()`  | bool | If the player is an admin or not  |
 | `getCompanyId()`  | int | The players company ID  |
