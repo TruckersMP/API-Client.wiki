@@ -1,6 +1,6 @@
 ## Making Requests
 
-To make a request to the API, you can use one the following methods on an instance of Client:
+To make a request to the API, you can use one the following methods on an instance of `Client`:
 
 - `$client->player(int $id): PlayerRequest`
 - `$client->bans(int $id): BanRequest`
