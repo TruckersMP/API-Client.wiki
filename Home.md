@@ -12,9 +12,9 @@ If you want to use the API without the library, check out the [API Documentation
 - [[Installation & Usage|https://github.com/TruckersMP/API-Client/wiki/Installation-&-Usage]]
 - [[Making Requests]]
   - [[Player Request]]
-  - Bans Request
-  - Servers Request
-  - Companies Request
-  - Company Request
-  - Version Request
-  - Rules Request
+  - [[Bans Request]]
+  - [[Servers Request]]
+  - [[Companies Request]]
+  - [[Company Request]]
+  - [[Version Request]]
+  - [[Rules Request]]
