@@ -1,7 +1,5 @@
 To get the current TruckersMP rules as shown [here](https://truckersmp.com/rules), you can call the `rules()` method on the `Client` instance:
 
-### Example
-
 ```php
 <?php
 
@@ -22,3 +20,33 @@ To get the data from the model, a couple of helpful getters have been created as
 | ------------- | ------------- | ------------- |
 | `getRules()`  | string | The rules in a markdown format  |
 | `getRevision()`  | int | The version of the rules  |
+
+### Example
+
+Below is an example of how you would get the markdown rules:
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\Client();
+
+$rules = $client->rules()->get();
+
+$markdown = $rules->getRules();
+```
+
+To get the revision number, you can use the following snippet:
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\Client();
+
+$rules = $client->rules()->get();
+
+$revision = $rules->getRevision();
+```
