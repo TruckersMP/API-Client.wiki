@@ -1,5 +1,3 @@
-## Installation
-
 You can install the package via [Composer](https://getcomposer.org/). Run the following command:
 
 ```bash
