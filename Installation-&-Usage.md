@@ -19,7 +19,7 @@ Once you have installed the package, you can create a new instance of the Client
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 ```
 
