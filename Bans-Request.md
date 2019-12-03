@@ -7,7 +7,7 @@ In order to get the bans for a player, you can call the `bans()` method on the `
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $player = $client->bans('76561198154335536')->get();
 ```
@@ -19,7 +19,7 @@ $player = $client->bans('76561198154335536')->get();
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $player = $client->bans(28159)->get();
 ```
@@ -35,7 +35,7 @@ The `BanCollection` returns an array of `Ban` models. You can loop through the b
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 $bans = $client->bans(28159)->get();
 
 foreach ($bans as $ban) {
@@ -67,7 +67,7 @@ Below is an example of how you would get the reason for each ban:
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 $bans = $client->bans(28159)->get();
 
 foreach ($bans as $ban) {
