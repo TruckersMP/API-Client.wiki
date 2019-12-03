@@ -7,7 +7,7 @@ You can get the information for a player by calling the `player()` method on the
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $player = $client->player('76561198154335536')->get();
 ```
@@ -19,7 +19,7 @@ $player = $client->player('76561198154335536')->get();
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $player = $client->player(28159)->get();
 ```
@@ -58,7 +58,7 @@ Below is an example of how you would get the players name:
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 $player = $client->player(28159)->get();
 
 $name = $client->getName();
