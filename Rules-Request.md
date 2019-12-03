@@ -5,7 +5,7 @@ To get the current TruckersMP rules as shown [here](https://truckersmp.com/rules
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $rules = $client->rules()->get();
 ```
@@ -30,7 +30,7 @@ Below is an example of how you would get the markdown rules:
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $rules = $client->rules()->get();
 
@@ -44,7 +44,7 @@ To get the revision number, you can use the following snippet:
 
 require_once('vendor/autoload.php');
 
-$client = new TruckersMP\Client();
+$client = new TruckersMP\APIClient\Client();
 
 $rules = $client->rules()->get();
 
