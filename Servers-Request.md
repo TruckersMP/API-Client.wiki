@@ -55,7 +55,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `isEvent()`  | bool | If the server is an event server  |
 | `isSpecialEvent()`  | bool | If the server hosts special event files (e.g. map edits, special cargos or new paint jobs)  |
 | `hasPromods()`  | bool | If the  server hosts ProMods  |
-| `hasSyncDelay()`  | bool | ...  |
+| `getSyncDelay()`  | int | The server tick rate  |
 
 ### Example
 
