@@ -63,3 +63,72 @@ $player = $client->player(28159)->get();
 
 $name = $client->getName();
 ```
+
+## Sub Requests
+
+There are a few helpful methods which have been added to the `Player` model to perform additional requests. The following methods are available:
+
+| Method  | Type | Description |
+| ------------- | ------------- | ------------- |
+| `getBans()`  | BanCollection | Get the bans for the player  |
+| `getCompany()`  | ?Company | The players company or null if they are not part of one  |
+| `getCompanyMember()`  | ?CompanyMember | The player as a company member or null if they are not part of a company  |
+| `getCompanyRole()`  | ?CompanyRole | The players company role or null if they are not part of a company |
+
+### Examples
+
+You can get the bans for the player by executing the following script, this will make 2 calls to the API and will return an instance of `BanCollection`. For more information on the `BanRequest` or `Ban` model, please refer to the [[Bans Request]] page.
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\APIClient\Client();
+
+$player = $client->player(28159)->get();
+$bans = $player->getBans();
+
+foreach ($bans as $ban) {
+    // $ban is an instance of a `Ban` model
+}
+```
+
+If you would like to get the company which the player is part of, you can execute the following request. This will make 2 calls to the API and return an instance of the `Company` model. For more information on the `CompanyRequest` or `Company` model, please refer this [[Company Request]] page.
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\APIClient\Client();
+
+$player = $client->player(28159)->get();
+$company = $player->getCompany(); // Instance of `Company` model
+```
+
+To get the player as a company member, you can execute the following request. This will make 2 separate calls to the API and return an instance of the `CompanyMember` model.
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\APIClient\Client();
+
+$player = $client->player(28159)->get();
+$member = $player->getCompanyMember(); // Instance of `CompanyMember` model
+```
+
+The players company role can be got by executing the following, which will return an instance of the `CompanyRole` model. **Please note this will call the API 3 times as we first need to get the member**.
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\APIClient\Client();
+
+$player = $client->player(28159)->get();
+$role = $player->getCompanyRole(); // Instance of `CompanyRole` model
+```
