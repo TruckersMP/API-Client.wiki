@@ -8,5 +8,5 @@
   - [[Company Request]]
   - [[Version Request]]
   - [[Rules Request]]
-- [[Caching]]
-- [[Timestamps]]
+- **[[Caching]]**
+- **[[Timestamps]]**
