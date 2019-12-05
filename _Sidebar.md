@@ -1,5 +1,5 @@
 - **[[Home]]**
-- **[Installation & Usage](https://github.com/TruckersMP/API-Client/wiki/Installation-&-Usage)**
+- **[[Installation & Usage|https://github.com/TruckersMP/API-Client/wiki/Installation-&-Usage]]**
 - **[[Making Requests]]**
   - [[Player Request]]
   - [[Bans Request]]
