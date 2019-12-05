@@ -18,3 +18,5 @@ If you want to use the API without the library, check out the [API Documentation
   - [[Company Request]]
   - [[Version Request]]
   - [[Rules Request]]
+- [[Caching]]
+- [[Timestamps]]
