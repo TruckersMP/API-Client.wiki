@@ -34,7 +34,7 @@ $client = new TruckersMP\APIClient\Client();
 
 $rules = $client->rules()->get();
 
-$markdown = $rules->getRules();
+echo $rules->getRules();
 ```
 
 To get the revision number, you can use the following snippet:
@@ -47,6 +47,7 @@ require_once('vendor/autoload.php');
 $client = new TruckersMP\APIClient\Client();
 
 $rules = $client->rules()->get();
-
 $revision = $rules->getRevision();
+
+echo 'This is revision {$revision} of the rules.';
 ```
