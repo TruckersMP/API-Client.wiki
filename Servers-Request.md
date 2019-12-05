@@ -59,7 +59,7 @@ To get the data from the model, a number of helpful getters have been created as
 
 ### Example
 
-Below is an example of how you would get the name for each server:
+Below is an example of how you would get the total number of online players:
 
 ```php
 <?php
@@ -69,7 +69,11 @@ require_once('vendor/autoload.php');
 $client = new TruckersMP\APIClient\Client();
 $servers = $client->servers()->get();
 
+$onlinePlayers = 0;
+
 foreach ($servers as $server) {
-    $name = $server->getName();
+    $onlinePlayers += $server->getPlayers();
 }
+
+echo "{$onlinePlayers} truckers are driving now.";
 ```
