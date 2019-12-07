@@ -39,9 +39,15 @@ require_once('vendor/autoload.php');
 $client = new TruckersMP\APIClient\Client();
 $version = $client->version()->get();
 
-echo 'The current version of TruckersMP is {$version->getName()}
-     which supports v{$version->getSupportedETS2GameVersion()} of ETS2
-     and v{$version->getSupportedATSGameVersion()} of ATS.';
+$currentVersion = $version->getName();
+$supportedETS2Version = $version->getSupportedETS2GameVersion();
+$supportedATSVersion = $version->getSupportedATSGameVersion();
+
+$versionInfo = 'The current version of TruckersMP is {$currentVersion}';
+$versionInfo .= ' which supports v{$supportedETS2Version} of ETS2';
+$versionInfo .= ' and v{$supportedATSVersion} of ATS.';
+
+echo $versionInfo;
 ```
 
 ## The Checksum Model
