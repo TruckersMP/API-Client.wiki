@@ -41,7 +41,7 @@ foreach ($members->getMembers() as $member) {
     array_put($names, $member->getName());
 }
 
-echo implode(‘, ‘, $names);
+echo implode(', ', $names);
 ```
 
 <a name="method-count"></a>
