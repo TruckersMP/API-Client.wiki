@@ -4,11 +4,20 @@
 
 ## Introduction
 
-...
+A company can have multiple members and you can these members by using the examples shown below. If you want to get a specific member, check out the [[Member Request]] page.
 
 ## Getting Members
 
-...
+To get the members for a company, you can call the `members()` method on the `CompanyRequest`. This will return an instance of `MemberIndexRequest`.
+
+```php
+<?php
+
+require_once('vendor/autoload.php');
+
+$client = new TruckersMP\APIClient();
+$members = $client->company(1)->members(); // This is instance of `MemberIndexRequest`
+```
 
 ## Available Methods
 
