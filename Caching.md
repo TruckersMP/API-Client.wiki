@@ -6,7 +6,7 @@
 
 It is recommend that you cache the response from the API to use the service responsibly.
 
-If you require a high rate of requests against the API, you should contact Krashnz, ShawnCZek, J-M & Kat_pw with a rationale and contact email for high-rate usage.
+If you require a high rate of requests against the API, you should contact [Krashnz](https://github.com/Krashnz), [ShawnCZek](https://github.com/ShawnCZek), [J-M](https://github.com/jean8mathieu) & [Kat_pw](https://github.com/craig-seeman) with a rationale and contact email for high-rate usage.
 
 ## Laravel
 
