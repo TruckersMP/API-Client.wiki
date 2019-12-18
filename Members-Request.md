@@ -47,7 +47,7 @@ echo implode(', ', $names);
 <a name="method-count"></a>
 `getCount()`
 
-The `getCount` methods returns the number members in the company.
+The `getCount` method returns the number members in the company.
 
 ```php
 $members = $client->company(1)->members()->get();
