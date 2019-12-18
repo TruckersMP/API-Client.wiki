@@ -16,12 +16,12 @@ To get the members for a company, you can call the `members()` method on the `Co
 require_once('vendor/autoload.php');
 
 $client = new TruckersMP\APIClient();
-$members = $client->company(1)->members()->get(); // This is instance of `MemberIndexRequest`
+$members = $client->company(1)->members()->get(); // This is instance of `CompanyMemberIndex`
 ```
 
 ## Available Methods
 
-The `MemberIndexRequest` has a couple of methods to get additional information about the company members.
+The `CompanyMemberIndex` class has a couple of methods to get additional information about the company members.
 
 - [getMembers](#method-members)
 - [getCount](#method-count)
