@@ -61,7 +61,7 @@ require_once('vendor/autoload.php');
 $client = new TruckersMP\APIClient\Client();
 $player = $client->player(28159)->get();
 
-$name = $client->getName();
+echo 'The players name is ' . $client->getName();
 ```
 
 ## Sub Requests
@@ -89,9 +89,12 @@ $client = new TruckersMP\APIClient\Client();
 $player = $client->player(28159)->get();
 $bans = $player->getBans();
 
+$banCount = 0;
 foreach ($bans as $ban) {
-    // $ban is an instance of a `Ban` model
+    $banCount++;
 }
+
+echo 'This player has {$banCount} bans';
 ```
 
 If you would like to get the company which the player is part of, you can execute the following request. This will make 2 calls to the API and return an instance of the `Company` model. For more information on the `CompanyRequest` or `Company` model, please refer this [[Company Request]] page.
@@ -105,6 +108,8 @@ $client = new TruckersMP\APIClient\Client();
 
 $player = $client->player(28159)->get();
 $company = $player->getCompany(); // Instance of `Company` model
+
+echo $player->getName() . ' is part of ' . $company->getName();
 ```
 
 To get the player as a company member, you can execute the following request. This will make 2 separate calls to the API and return an instance of the `CompanyMember` model.
@@ -131,4 +136,6 @@ $client = new TruckersMP\APIClient\Client();
 
 $player = $client->player(28159)->get();
 $role = $player->getCompanyRole(); // Instance of `CompanyRole` model
+
+echo 'This player has the ' . $role->getName() . ' role.';
 ```
