@@ -8,7 +8,7 @@ A company can have multiple members and you can these members by using the examp
 
 ## Getting Members
 
-To get the members for a company, you can call the `members()` method on the `CompanyRequest`. This will return an instance of `MemberIndexRequest`.
+To get the members for a company, you can call the `members()` method on the `CompanyRequest`. This will return an instance of `CompanyMemberIndex`.
 
 ```php
 <?php
