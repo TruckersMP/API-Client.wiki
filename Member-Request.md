@@ -21,7 +21,7 @@ $member = $client->company(1)->member(1)->get(); // This is an instance of `Comp
 
 ## Available Methods
 
-The `CompanyMember` model has a couple of methods to get additional information about the company members.
+The `CompanyMember` model has a couple of methods to get additional information about the company member.
 
 - [getId]()
 - [getUserId]()
