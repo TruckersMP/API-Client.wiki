@@ -1,12 +1,12 @@
 - [Introduction](#introduction)
-- [Getting Members](#getting-members)
+- [Getting a Member](#getting-a-members)
 - [Available Methods](#available-methods)
 
 ## Introduction
 
 Each company member relates to a player and you can the information for a member by executing the following request. If you want to get all the members for a company, check out the [[Members Request]] page.
 
-## Getting Members
+## Getting a Member
 
 To get the information about a member, you can call the `member(int $id)` method on an instance of `CompanyRequest`. This will return an instance of `CompanyMember`.
 
