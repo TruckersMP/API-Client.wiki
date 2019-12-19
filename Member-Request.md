@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Each company member relates to a player and you can the information for a member by executing the following request. If you want to get all the members for a company, check out the [[Members Request]] page,
+Each company member relates to a player and you can the information for a member by executing the following request. If you want to get all the members for a company, check out the [[Members Request]] page.
 
 ## Getting Members
 
