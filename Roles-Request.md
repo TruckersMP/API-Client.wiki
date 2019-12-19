@@ -18,7 +18,7 @@ $client = new TruckersMP\APIClient();
 $roles = $client->company(1)->roles()->get(); // This is instance of `RoleCollection`
 ```
 
-You can then loop through the roles to get information about a specific role. For more information, check out the available methods on the [[RoleRequest]] page.
+You can then loop through the roles to get information about a specific role. For more information, check out the available methods on the [[Role Request]] page.
 
 ```
 $roles = $client->company(1)->roles()->get();
