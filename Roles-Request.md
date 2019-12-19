@@ -1,11 +1,11 @@
 - [Introduction](#introduction)
-- [Getting Roles](#getting-members)
+- [Getting Roles](#getting-roles)
 
 ## Introduction
 
 Companies can group their members together using roles. These roles can also be assigned permissions to extend a members abilities. To get a companies roles you can execute the following code.
 
-## Getting Members
+## Getting Roles
 
 To get the roles for a company, you can call the `roles()` method on the `CompanyRequest`. This will return an instance of `RoleCollection`.
 
