@@ -51,7 +51,7 @@ The `getName` method returns the name of the role.
 ```php
 $role = $client->company(1)->role(1)->get();
 
-echo 'The name of the role is ' . $member->getName();
+echo 'The name of the role is ' . $role->getName();
 ```
 
 <a name="method-order"></a>
