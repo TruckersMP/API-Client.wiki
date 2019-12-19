@@ -1,12 +1,12 @@
 - [Introduction](#introduction)
-- [Getting Members](#getting-members)
+- [Getting a Role](#getting-a-role)
 - [Available Methods](#available-methods)
 
 ## Introduction
 
 Each company member is assigned a role when they join a company. This role is then assigned permissions to give the player access to additional features within the company. To get the information about a role, you can execute the following commands.
 
-## Getting Members
+## Getting a role
 
 To get the information about a role, you can call the `role(int $id)` method on an instance of `CompanyRequest`. This will return an instance of `CompanyRole`.
 
