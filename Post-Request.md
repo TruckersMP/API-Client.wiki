@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Companies have a news feature which is made of up posts. To get the information about a post, you can execute the following code.
+Companies have a news feature which is made up of posts. To get the information about a post, you can execute the following code.
 
 ## Getting a Post
 
