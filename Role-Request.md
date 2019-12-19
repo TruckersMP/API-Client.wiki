@@ -35,7 +35,7 @@ The `CompanyRole` model has a couple of methods to get additional information ab
 <a name="method-id"></a>
 `getId()`
 
-The `getId` method returns the ID of the company.
+The `getId` method returns the ID of the role.
 
 ```php
 $role = $client->company(1)->role(1)->get();
