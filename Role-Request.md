@@ -88,7 +88,7 @@ The `getCreatedAt` method returns the date the role was created as an instance o
 ```
 $role = $client->company(1)->role(1)->get();
 
-echo 'This role was created ' . $role-> diffForHumans();
+echo 'This role was created ' . $role->diffForHumans();
 ```
 
 <a name="method-updated"></a>
@@ -99,5 +99,5 @@ The `getUpdatedAt` method returns the date the role was last updated as an insta
 ```
 $role = $client->company(1)->role(1)->get();
 
-echo 'This role was updated ' . $role-> diffForHumans();
+echo 'This role was updated ' . $role->diffForHumans();
 ```
