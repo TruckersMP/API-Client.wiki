@@ -61,7 +61,7 @@ require_once('vendor/autoload.php');
 $client = new TruckersMP\APIClient\Client();
 $player = $client->player(28159)->get();
 
-echo 'The players name is ' . $client->getName();
+echo 'The players name is ' . $player->getName();
 ```
 
 ## Sub Requests
