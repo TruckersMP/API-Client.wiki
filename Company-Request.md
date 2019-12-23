@@ -57,8 +57,22 @@ echo 'The companies name is ' . $company->getName();
 
 ## The Social Model
 
-...
+The `Social` model returns the companies social information.
+
+| Method  | Type | Description |
+| ------------- | ------------- | ------------- |
+| `getTwitter()`  | ?string | The companies Twitter URL  |
+| `getFacebook()`  | ?string | The companies Facebook URL  |
+| `getTwitch()`  | ?string | The companies Twitch URL  |
+| `getPlays()`  | ?string | The companies PlaysTV URL  |
+| `getDiscord()`  | ?string | The companies Discord URL   |
+| `getYouTube()`  | ?string | The companies YouTube URL  |
 
 ## The Game Model
 
-...
+The `Game` model has a couple of methods to get the supported company games.
+
+| Method  | Type | Description |
+| ------------- | ------------- | ------------- |
+| `isAts()`  | bool | The company supports American Truck Simulator  |
+| `isEts()`  | bool | The company supports Euro Truck Simulator 2  |
