@@ -64,7 +64,6 @@ The `Social` model returns the companies social information.
 | `getTwitter()`  | ?string | The companies Twitter URL  |
 | `getFacebook()`  | ?string | The companies Facebook URL  |
 | `getTwitch()`  | ?string | The companies Twitch URL  |
-| `getPlays()`  | ?string | The companies PlaysTV URL  |
 | `getDiscord()`  | ?string | The companies Discord URL   |
 | `getYouTube()`  | ?string | The companies YouTube URL  |
 
