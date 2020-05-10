@@ -4,4 +4,4 @@ If you have any questions about the library, you can create a topic on our [foru
 
 #### License
 
-This package is open-source and is licensed under the [MIT license](https://github.com/TruckersMP/API-Client/blob/master/LICENSE).
+This package is open-source and is licensed under the [MIT license](https://github.com/TruckersMP/API-Client/blob/master/LICENSE.md).
