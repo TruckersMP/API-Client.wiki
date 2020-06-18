@@ -36,6 +36,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `getRecruitment()`  | string | The companies recruitment status  |
 | `getLanguage()`  | string | The companies primary language  |
 | `isVerified()`  | bool | Is the company verified or not  |
+| `isValidated()` | bool | Check if the company is validated or not  |
 | `getCreatedDate()`  | Carbon | The timestamp the company was created  |
 | `isRecruitmentClosed()`  | bool | Is recruitment closed  |
 | `isRecruitmentOpen()`  | bool | Is recruitment open  |
