@@ -49,7 +49,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `getCompanyName()`  | string | The players company name  |
 | `isInCompany()`  | bool | If the player is in a company  |
 | `getCompanyMemberId()`  | int | The players company member ID  |
-| `getDiscordSnowflake()` | string|null | The players Discord Snowflake if set to public  |
+| `getDiscordSnowflake()` | ?string | The players Discord Snowflake if set to public  |
 
 ### Example
 
