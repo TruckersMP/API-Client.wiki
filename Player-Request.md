@@ -40,6 +40,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `getSteamID64()`  | string | The players SteamID64  |
 | `getGroupId()`  | int | The ID of the group the player belongs to  |
 | `getGroupName()`  | string | The name of the group the player belongs to  |
+| `getGroupColor()` | string | The hex colour of the players group  |
 | `isBanned()`  | bool | If the user is currently banned  |
 | `getBannedUntilDate()`  | ?Carbon | The date and time the ban will expire (UTC) or null if not banned or ban is permanent  |
 | `hasBansHidden()`  | bool | If the players bans are hidden  |
@@ -48,6 +49,7 @@ To get the data from the model, a number of helpful getters have been created as
 | `getCompanyName()`  | string | The players company name  |
 | `isInCompany()`  | bool | If the player is in a company  |
 | `getCompanyMemberId()`  | int | The players company member ID  |
+| `getDiscordSnowflake()` | string|null | The players Discord Snowflake if set to public  |
 
 ### Example
 
