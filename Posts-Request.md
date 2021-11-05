@@ -28,5 +28,5 @@ foreach ($posts as $post) {
     $count++;
 }
 
-echo 'This company has {$count} posts';
+echo "This company has {$count} posts";
 ```
