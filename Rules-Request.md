@@ -49,5 +49,5 @@ $client = new TruckersMP\APIClient\Client();
 $rules = $client->rules()->get();
 $revision = $rules->getRevision();
 
-echo 'This is revision {$revision} of the rules.';
+echo "This is revision {$revision} of the rules";
 ```
