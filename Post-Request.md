@@ -82,7 +82,7 @@ echo $post->getContent();
 
 The `getAuthor` method returns the name of the author who made the post.
 
-```
+```php
 $post = $client->company(17)->post(121)->get();
 
 echo 'Author: ' . $post->getAuthor();
@@ -93,7 +93,7 @@ echo 'Author: ' . $post->getAuthor();
 
 The `getAuthorId` method returns the ID of the author who wrote the post.
 
-```
+```php
 $post = $client->company(17)->post(121)->get();
 
 echo 'The ID of the author is ' . $post->getAuthorId();
@@ -104,7 +104,7 @@ echo 'The ID of the author is ' . $post->getAuthorId();
 
 The `isPinned` method returns whether or not the post is pinned to the companies page.
 
-```
+```php
 $post = $client->company(17)->post(121)->get();
 
 if ($post->isPinned()) {
