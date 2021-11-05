@@ -53,5 +53,5 @@ The `getCount` method returns the number members in the company.
 $members = $client->company(1)->members()->get();
 $count = $members->getCount();
 
-echo 'There are {$count} members in this company.';
+echo "There are {$count} members in this company.";
 ```
