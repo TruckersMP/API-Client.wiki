@@ -20,7 +20,7 @@ $posts = $client->company(1)->posts()->get(); // This is instance of `PostCollec
 
 You can then loop through the posts to get information about a specific post. For more information, check out the available methods on the [[Post Request]] page.
 
-```
+```php
 $posts = $client->company(1)->posts()->get();
 
 $count = 0;
