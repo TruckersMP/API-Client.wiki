@@ -85,7 +85,7 @@ if ($role->isOwner()) {
 
 The `getCreatedAt` method returns the date the role was created as an instance of Carbon. For more information on dates, please refer to the [[timestamps]] page.
 
-```
+```php
 $role = $client->company(1)->role(1)->get();
 
 echo 'This role was created ' . $role->diffForHumans();
@@ -96,7 +96,7 @@ echo 'This role was created ' . $role->diffForHumans();
 
 The `getUpdatedAt` method returns the date the role was last updated as an instance of Carbon. For more information on dates, please refer to the [[timestamps]] page.
 
-```
+```php
 $role = $client->company(1)->role(1)->get();
 
 echo 'This role was updated ' . $role->diffForHumans();
